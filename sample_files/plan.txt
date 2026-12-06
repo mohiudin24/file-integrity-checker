@@ -1,0 +1,4 @@
+Project plan
+Step 1: Learn Python basics
+Step 2: Learn networking
+Step 3: Build small tools
